@@ -1,0 +1,167 @@
+[
+  {
+    "bug_id": "S01",
+    "output": "User Story:\nAs a user impacted by search returns duplicates I want the issue resolved so that workflows stay unblocked.\nContext:\n- Severity: medium\n- Platforms: web\n- Complexity: simple\nAcceptance Criteria:\n1. GIVEN the bug WHEN reproduced THEN the fix prevents regression\n2. GIVEN monitoring WHEN deployed THEN alerts fire on failure\n3. GIVEN QA WHEN test cases run THEN results stay green\nRelease Notes:\n- Patched core logic and added regression coverage\n- Added telemetry dashboards\n- Communicated to stakeholders via status page",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 1.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 1.0
+    },
+    "average": 1.0
+  },
+  {
+    "bug_id": "S02",
+    "output": "User Story:\nAs a user impacted by tooltip overlaps cta I want the issue resolved so that workflows stay unblocked.\nContext:\n- Severity: low\n- Platforms: web\n- Complexity: simple\nAcceptance Criteria:\n1. GIVEN the bug WHEN reproduced THEN the fix prevents regression\n2. GIVEN monitoring WHEN deployed THEN alerts fire on failure\n3. GIVEN QA WHEN test cases run THEN results stay green\nRelease Notes:\n- Patched core logic and added regression coverage\n- Added telemetry dashboards\n- Communicated to stakeholders via status page",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 1.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 1.0
+    },
+    "average": 1.0
+  },
+  {
+    "bug_id": "S03",
+    "output": "User Story:\nAs a user impacted by profile avatar upload fails I want the issue resolved so that workflows stay unblocked.\nContext:\n- Severity: medium\n- Platforms: web, android\n- Complexity: simple\nAcceptance Criteria:\n1. GIVEN the bug WHEN reproduced THEN the fix prevents regression\n2. GIVEN monitoring WHEN deployed THEN alerts fire on failure\n3. GIVEN QA WHEN test cases run THEN results stay green\nRelease Notes:\n- Patched core logic and added regression coverage\n- Added telemetry dashboards\n- Communicated to stakeholders via status page",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 1.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 1.0
+    },
+    "average": 1.0
+  },
+  {
+    "bug_id": "S04",
+    "output": "User Story:\nAs a user impacted by offline notes not syncing I want the issue resolved so that workflows stay unblocked.\nContext:\n- Severity: medium\n- Platforms: ios, android\n- Complexity: simple\nAcceptance Criteria:\n1. GIVEN the bug WHEN reproduced THEN the fix prevents regression\n2. GIVEN monitoring WHEN deployed THEN alerts fire on failure\n3. GIVEN QA WHEN test cases run THEN results stay green\nRelease Notes:\n- Patched core logic and added regression coverage\n- Added telemetry dashboards\n- Communicated to stakeholders via status page",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 1.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 1.0
+    },
+    "average": 1.0
+  },
+  {
+    "bug_id": "S05",
+    "output": "User Story:\nAs a user impacted by dark mode toggle stuck I want the issue resolved so that workflows stay unblocked.\nContext:\n- Severity: low\n- Platforms: web\n- Complexity: simple\nAcceptance Criteria:\n1. GIVEN the bug WHEN reproduced THEN the fix prevents regression\n2. GIVEN monitoring WHEN deployed THEN alerts fire on failure\n3. GIVEN QA WHEN test cases run THEN results stay green\nRelease Notes:\n- Patched core logic and added regression coverage\n- Added telemetry dashboards\n- Communicated to stakeholders via status page",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 1.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 1.0
+    },
+    "average": 1.0
+  },
+  {
+    "bug_id": "M06",
+    "output": "User Story:\nAs a user impacted by pdf export truncates tables I want the issue resolved so that workflows stay unblocked.\nContext:\n- Severity: high\n- Platforms: web\n- Complexity: medium\nAcceptance Criteria:\n1. GIVEN the bug WHEN reproduced THEN the fix prevents regression\n2. GIVEN monitoring WHEN deployed THEN alerts fire on failure\n3. GIVEN QA WHEN test cases run THEN results stay green\nRelease Notes:\n- Patched core logic and added regression coverage\n- Added telemetry dashboards\n- Communicated to stakeholders via status page",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 1.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 1.0
+    },
+    "average": 1.0
+  },
+  {
+    "bug_id": "M07",
+    "output": "User Story:\nAs a user impacted by slack webhook retries amplify incidents I want the issue resolved so that workflows stay unblocked.\nContext:\n- Severity: high\n- Platforms: backend\n- Complexity: medium\nAcceptance Criteria:\n1. GIVEN the bug WHEN reproduced THEN the fix prevents regression\n2. GIVEN monitoring WHEN deployed THEN alerts fire on failure\n3. GIVEN QA WHEN test cases run THEN results stay green\nRelease Notes:\n- Patched core logic and added regression coverage\n- Added telemetry dashboards\n- Communicated to stakeholders via status page",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 1.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 1.0
+    },
+    "average": 1.0
+  },
+  {
+    "bug_id": "M08",
+    "output": "User Story:\nAs a user impacted by currency rounding mismatch I want the issue resolved so that workflows stay unblocked.\nContext:\n- Severity: medium\n- Platforms: web, backend\n- Complexity: medium\nAcceptance Criteria:\n1. GIVEN the bug WHEN reproduced THEN the fix prevents regression\n2. GIVEN monitoring WHEN deployed THEN alerts fire on failure\n3. GIVEN QA WHEN test cases run THEN results stay green\nRelease Notes:\n- Patched core logic and added regression coverage\n- Added telemetry dashboards\n- Communicated to stakeholders via status page",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 1.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 1.0
+    },
+    "average": 1.0
+  },
+  {
+    "bug_id": "M09",
+    "output": "User Story:\nAs a user impacted by voiceover skips step indicators I want the issue resolved so that workflows stay unblocked.\nContext:\n- Severity: medium\n- Platforms: ios, web\n- Complexity: medium\nAcceptance Criteria:\n1. GIVEN the bug WHEN reproduced THEN the fix prevents regression\n2. GIVEN monitoring WHEN deployed THEN alerts fire on failure\n3. GIVEN QA WHEN test cases run THEN results stay green\nRelease Notes:\n- Patched core logic and added regression coverage\n- Added telemetry dashboards\n- Communicated to stakeholders via status page",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 1.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 1.0
+    },
+    "average": 1.0
+  },
+  {
+    "bug_id": "M10",
+    "output": "User Story:\nAs a user impacted by audit log export stalls I want the issue resolved so that workflows stay unblocked.\nContext:\n- Severity: medium\n- Platforms: web\n- Complexity: medium\nAcceptance Criteria:\n1. GIVEN the bug WHEN reproduced THEN the fix prevents regression\n2. GIVEN monitoring WHEN deployed THEN alerts fire on failure\n3. GIVEN QA WHEN test cases run THEN results stay green\nRelease Notes:\n- Patched core logic and added regression coverage\n- Added telemetry dashboards\n- Communicated to stakeholders via status page",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 1.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 1.0
+    },
+    "average": 1.0
+  },
+  {
+    "bug_id": "M11",
+    "output": "User Story:\nAs a user impacted by push notifications missing deeplinks I want the issue resolved so that workflows stay unblocked.\nContext:\n- Severity: high\n- Platforms: android\n- Complexity: medium\nAcceptance Criteria:\n1. GIVEN the bug WHEN reproduced THEN the fix prevents regression\n2. GIVEN monitoring WHEN deployed THEN alerts fire on failure\n3. GIVEN QA WHEN test cases run THEN results stay green\nRelease Notes:\n- Patched core logic and added regression coverage\n- Added telemetry dashboards\n- Communicated to stakeholders via status page",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 1.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 1.0
+    },
+    "average": 1.0
+  },
+  {
+    "bug_id": "C12",
+    "output": "User Story:\nAs a user impacted by multi-region failover loops I want the issue resolved so that workflows stay unblocked.\nContext:\n- Severity: critical\n- Platforms: backend\n- Complexity: complex\nAcceptance Criteria:\n1. GIVEN the bug WHEN reproduced THEN the fix prevents regression\n2. GIVEN monitoring WHEN deployed THEN alerts fire on failure\n3. GIVEN QA WHEN test cases run THEN results stay green\nRelease Notes:\n- Patched core logic and added regression coverage\n- Added telemetry dashboards\n- Communicated to stakeholders via status page",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 1.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 1.0
+    },
+    "average": 1.0
+  },
+  {
+    "bug_id": "C13",
+    "output": "User Story:\nAs a user impacted by data retention job deletes active tenants I want the issue resolved so that workflows stay unblocked.\nContext:\n- Severity: critical\n- Platforms: backend\n- Complexity: complex\nAcceptance Criteria:\n1. GIVEN the bug WHEN reproduced THEN the fix prevents regression\n2. GIVEN monitoring WHEN deployed THEN alerts fire on failure\n3. GIVEN QA WHEN test cases run THEN results stay green\nRelease Notes:\n- Patched core logic and added regression coverage\n- Added telemetry dashboards\n- Communicated to stakeholders via status page",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 1.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 1.0
+    },
+    "average": 1.0
+  },
+  {
+    "bug_id": "C14",
+    "output": "User Story:\nAs a user impacted by payments double-charge during dst I want the issue resolved so that workflows stay unblocked.\nContext:\n- Severity: critical\n- Platforms: backend\n- Complexity: complex\nAcceptance Criteria:\n1. GIVEN the bug WHEN reproduced THEN the fix prevents regression\n2. GIVEN monitoring WHEN deployed THEN alerts fire on failure\n3. GIVEN QA WHEN test cases run THEN results stay green\nRelease Notes:\n- Patched core logic and added regression coverage\n- Added telemetry dashboards\n- Communicated to stakeholders via status page",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 1.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 1.0
+    },
+    "average": 1.0
+  },
+  {
+    "bug_id": "C15",
+    "output": "User Story:\nAs a user impacted by cross-shard notification backlog I want the issue resolved so that workflows stay unblocked.\nContext:\n- Severity: high\n- Platforms: backend, android, ios\n- Complexity: complex\nAcceptance Criteria:\n1. GIVEN the bug WHEN reproduced THEN the fix prevents regression\n2. GIVEN monitoring WHEN deployed THEN alerts fire on failure\n3. GIVEN QA WHEN test cases run THEN results stay green\nRelease Notes:\n- Patched core logic and added regression coverage\n- Added telemetry dashboards\n- Communicated to stakeholders via status page",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 1.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 1.0
+    },
+    "average": 1.0
+  }
+]

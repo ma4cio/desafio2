@@ -1,0 +1,14 @@
+﻿name: bug_to_user_story_v1
+metadata:
+  version: 1
+  techniques:
+    - minimal-instructions
+system_prompt: |
+  You convert bug descriptions into user stories.
+rules:
+  - Provide a single sentence user story.
+examples:
+  - input: |
+      Bug: Login button is broken on Safari.
+    output: |
+      As a user I cannot login on Safari.
