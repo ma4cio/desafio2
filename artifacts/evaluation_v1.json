@@ -1,0 +1,167 @@
+[
+  {
+    "bug_id": "S01",
+    "output": "User Story: As a user affected by search returns duplicates I want the bug fixed so that I can keep working.",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 0.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 0.25
+    },
+    "average": 0.562
+  },
+  {
+    "bug_id": "S02",
+    "output": "User Story: As a user affected by tooltip overlaps cta I want the bug fixed so that I can keep working.",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 0.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 0.25
+    },
+    "average": 0.562
+  },
+  {
+    "bug_id": "S03",
+    "output": "User Story: As a user affected by profile avatar upload fails I want the bug fixed so that I can keep working.",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 0.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 0.25
+    },
+    "average": 0.562
+  },
+  {
+    "bug_id": "S04",
+    "output": "User Story: As a user affected by offline notes not syncing I want the bug fixed so that I can keep working.",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 0.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 0.25
+    },
+    "average": 0.562
+  },
+  {
+    "bug_id": "S05",
+    "output": "User Story: As a user affected by dark mode toggle stuck I want the bug fixed so that I can keep working.",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 0.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 0.25
+    },
+    "average": 0.562
+  },
+  {
+    "bug_id": "M06",
+    "output": "User Story: As a user affected by pdf export truncates tables I want the bug fixed so that I can keep working.",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 0.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 0.25
+    },
+    "average": 0.562
+  },
+  {
+    "bug_id": "M07",
+    "output": "User Story: As a user affected by slack webhook retries amplify incidents I want the bug fixed so that I can keep working.",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 0.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 0.25
+    },
+    "average": 0.562
+  },
+  {
+    "bug_id": "M08",
+    "output": "User Story: As a user affected by currency rounding mismatch I want the bug fixed so that I can keep working.",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 0.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 0.25
+    },
+    "average": 0.562
+  },
+  {
+    "bug_id": "M09",
+    "output": "User Story: As a user affected by voiceover skips step indicators I want the bug fixed so that I can keep working.",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 0.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 0.25
+    },
+    "average": 0.562
+  },
+  {
+    "bug_id": "M10",
+    "output": "User Story: As a user affected by audit log export stalls I want the bug fixed so that I can keep working.",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 0.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 0.25
+    },
+    "average": 0.562
+  },
+  {
+    "bug_id": "M11",
+    "output": "User Story: As a user affected by push notifications missing deeplinks I want the bug fixed so that I can keep working.",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 0.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 0.25
+    },
+    "average": 0.562
+  },
+  {
+    "bug_id": "C12",
+    "output": "User Story: As a user affected by multi-region failover loops I want the bug fixed so that I can keep working.",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 0.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 0.25
+    },
+    "average": 0.562
+  },
+  {
+    "bug_id": "C13",
+    "output": "User Story: As a user affected by data retention job deletes active tenants I want the bug fixed so that I can keep working.",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 0.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 0.25
+    },
+    "average": 0.562
+  },
+  {
+    "bug_id": "C14",
+    "output": "User Story: As a user affected by payments double-charge during dst I want the bug fixed so that I can keep working.",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 0.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 0.25
+    },
+    "average": 0.562
+  },
+  {
+    "bug_id": "C15",
+    "output": "User Story: As a user affected by cross-shard notification backlog I want the bug fixed so that I can keep working.",
+    "metrics": {
+      "Tone Score": 1.0,
+      "Acceptance Criteria Score": 0.0,
+      "User Story Format Score": 1.0,
+      "Completeness Score": 0.25
+    },
+    "average": 0.562
+  }
+]

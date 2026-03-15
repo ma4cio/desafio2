@@ -1,0 +1,22 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="960" height="400" viewBox="0 0 960 400">
+  <style>
+    .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 32px; font-weight: 600; fill: #0f172a; }
+    .label { font-family: "Segoe UI", Arial, sans-serif; font-size: 18px; fill: #1e293b; }
+    .value { font-family: "Consolas", "SFMono-Regular", monospace; font-size: 32px; font-weight: 700; fill: #0f766e; }
+    .value-warn { font-family: "Consolas", "SFMono-Regular", monospace; font-size: 32px; font-weight: 700; fill: #b45309; }
+  </style>
+  <rect width="960" height="400" rx="32" fill="#ffffff" stroke="#cbd5f5" stroke-width="2" />
+  <text class="title" x="60" y="80">Prompt Evolution Overview</text>
+  <g transform="translate(60 110)">
+    <rect width="380" height="220" rx="20" fill="#ecfdf5" stroke="#99f6e4" />
+    <text class="label" x="30" y="50">bug_to_user_story_v2</text>
+    <text class="value" x="30" y="110">Avg 1.00</text>
+    <text class="label" x="30" y="160">Meets LangSmith goal (>=0.90)</text>
+  </g>
+  <g transform="translate(520 110)">
+    <rect width="380" height="220" rx="20" fill="#fff7ed" stroke="#fed7aa" />
+    <text class="label" x="30" y="50">bug_to_user_story_v1</text>
+    <text class="value-warn" x="30" y="110">Avg 0.56</text>
+    <text class="label" x="30" y="160">Fails acceptance criteria and completeness</text>
+  </g>
+</svg>

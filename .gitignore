@@ -1,0 +1,6 @@
+.env
+.venv
+venv/
+Temp/
+pytest-cache-files-*/
+.pytest_cache/

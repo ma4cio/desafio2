@@ -1,0 +1,33 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <style>
+    .title { font-family: "Segoe UI", Arial, sans-serif; font-size: 36px; font-weight: 600; fill: #0f172a; }
+    .subtitle { font-family: "Segoe UI", Arial, sans-serif; font-size: 20px; fill: #334155; }
+    .label { font-family: "Segoe UI", Arial, sans-serif; font-size: 18px; fill: #475569; }
+    .value { font-family: "Segoe UI", Arial, sans-serif; font-size: 42px; font-weight: 700; fill: #0f766e; }
+  </style>
+  <rect width="960" height="540" rx="32" fill="#f8fafc" stroke="#cbd5f5" stroke-width="2" />
+  <text class="title" x="60" y="80">LangSmith Evaluation Snapshot</text>
+  <text class="subtitle" x="60" y="120">Run: bug_to_user_story_v2 - Model: gpt-4o-mini - Dataset: 15 bugs</text>
+  <rect x="60" y="150" width="840" height="140" rx="20" fill="#0f172a" />
+  <text class="subtitle" fill="#e2e8f0" x="90" y="200">All metrics reached the >=0.90 target.</text>
+  <text class="value" fill="#e2e8f0" x="90" y="260">AVG 1.00</text>
+  <g transform="translate(60 320)">
+    <rect width="840" height="140" rx="20" fill="#ffffff" stroke="#cbd5f5" />
+    <g transform="translate(40 30)">
+      <text class="label" x="0" y="0">Tone Score</text>
+      <text class="value" x="0" y="60">1.00</text>
+    </g>
+    <g transform="translate(240 30)">
+      <text class="label" x="0" y="0">Acceptance Criteria</text>
+      <text class="value" x="0" y="60">1.00</text>
+    </g>
+    <g transform="translate(460 30)">
+      <text class="label" x="0" y="0">User Story Format</text>
+      <text class="value" x="0" y="60">1.00</text>
+    </g>
+    <g transform="translate(720 30)">
+      <text class="label" x="0" y="0">Completeness</text>
+      <text class="value" x="0" y="60">1.00</text>
+    </g>
+  </g>
+</svg>
